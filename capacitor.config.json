@@ -1,0 +1,7 @@
+{
+  "appId": "com.clipkori.editor",
+  "appName": "ClipKori",
+  "webDir": "www",
+  "backgroundColor": "#14120f",
+  "android": { "allowMixedContent": true }
+}
